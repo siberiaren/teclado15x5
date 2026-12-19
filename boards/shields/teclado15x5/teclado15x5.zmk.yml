@@ -1,0 +1,7 @@
+file_format: "1"
+id: teclado15x5
+name: Teclado 15x5
+type: shield
+requires: [pro_micro]
+features:
+  - keys

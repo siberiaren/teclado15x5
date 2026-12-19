@@ -1,0 +1,3 @@
+# No whitespace after the comma or in the keyboard name!
+config SHIELD_TECLADO15X5
+    def_bool $(shields_list_contains,teclado15x5)
