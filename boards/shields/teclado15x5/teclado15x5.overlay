@@ -25,32 +25,32 @@
         diode-direction = "col2row";
         wakeup-source;
 
-        // Columns = outputs (col2row: diode stripe faces the row side)
+               // Columns = outputs, in order starting from the ESC end of each row
         col-gpios
-            = <&pro_micro 7 GPIO_ACTIVE_HIGH>   // C0  P0.11
-            , <&pro_micro 8 GPIO_ACTIVE_HIGH>   // C1  P1.04
-            , <&pro_micro 9 GPIO_ACTIVE_HIGH>   // C2  P1.06
-            , <&pro_micro 10 GPIO_ACTIVE_HIGH>  // C3  P0.09 (NFC pin used as GPIO)
-            , <&pro_micro 16 GPIO_ACTIVE_HIGH>  // C4  P0.10 (NFC pin used as GPIO)
-            , <&pro_micro 14 GPIO_ACTIVE_HIGH>  // C5  P1.11
-            , <&pro_micro 15 GPIO_ACTIVE_HIGH>  // C6  P1.13
-            , <&pro_micro 18 GPIO_ACTIVE_HIGH>  // C7  P1.15
-            , <&pro_micro 19 GPIO_ACTIVE_HIGH>  // C8  P0.02
-            , <&pro_micro 20 GPIO_ACTIVE_HIGH>  // C9  P0.29
-            , <&pro_micro 21 GPIO_ACTIVE_HIGH>  // C10 P0.31
-            , <&pro_micro 0 GPIO_ACTIVE_HIGH>   // C11 P0.08
-            , <&pro_micro 1 GPIO_ACTIVE_HIGH>   // C12 P0.06
-            , <&gpio1 1 GPIO_ACTIVE_HIGH>       // C13 P1.01 (middle pad)
-            , <&gpio1 2 GPIO_ACTIVE_HIGH>       // C14 P1.02 (middle pad)
+            = <&pro_micro 8 GPIO_ACTIVE_HIGH>   // C0  P1.04
+            , <&pro_micro 9 GPIO_ACTIVE_HIGH>   // C1  P1.06
+            , <&pro_micro 10 GPIO_ACTIVE_HIGH>  // C2  P0.09
+            , <&pro_micro 16 GPIO_ACTIVE_HIGH>  // C3  P0.10
+            , <&pro_micro 14 GPIO_ACTIVE_HIGH>  // C4  P1.11
+            , <&pro_micro 15 GPIO_ACTIVE_HIGH>  // C5  P1.13
+            , <&pro_micro 18 GPIO_ACTIVE_HIGH>  // C6  P1.15
+            , <&pro_micro 19 GPIO_ACTIVE_HIGH>  // C7  P0.02
+            , <&pro_micro 20 GPIO_ACTIVE_HIGH>  // C8  P0.29
+            , <&pro_micro 21 GPIO_ACTIVE_HIGH>  // C9  P0.31
+            , <&pro_micro 0 GPIO_ACTIVE_HIGH>   // C10 P0.08
+            , <&pro_micro 1 GPIO_ACTIVE_HIGH>   // C11 P0.06
+            , <&gpio1 1 GPIO_ACTIVE_HIGH>       // C12 P1.01
+            , <&gpio1 2 GPIO_ACTIVE_HIGH>       // C13 P1.02
+            , <&gpio1 7 GPIO_ACTIVE_HIGH>       // C14 P1.07
             ;
 
-        // Rows = inputs
+        // Rows = inputs: ESC row, Q row, A row, Z row, CTRL row
         row-gpios
-            = <&pro_micro 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R0 P0.17
-            , <&pro_micro 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R1 P0.20
-            , <&pro_micro 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R2 P0.22
-            , <&pro_micro 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R3 P0.24
-            , <&pro_micro 6 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R4 P1.00
+            = <&pro_micro 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R0 P0.20
+            , <&pro_micro 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R1 P0.22
+            , <&pro_micro 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R2 P0.24
+            , <&pro_micro 6 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R3 P1.00
+            , <&pro_micro 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  // R4 P0.11
             ;
     };
 };
